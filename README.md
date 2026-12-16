@@ -2,7 +2,7 @@
 
 A tiny mouse, a flashlight, and six cats. Build monster shadows from kitchen things and scare each cat before it reaches you.
 
-**Play:** https://pamanmeshy-hue.github.io/big-shadow/
+**Play:** https://mamakitabagus-afk.github.io/big-shadow/
 
 ## Controls
 | Action | Touch | Keyboard |
